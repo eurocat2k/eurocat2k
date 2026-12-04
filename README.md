@@ -92,7 +92,7 @@
     <img style="margin-bottom: 10px;" src="assets/img/sectorisation.png" alt="Radar Window Application" style="width:50%;"/>
   </div>
   <div style="padding: 20px;display:flex;flex-direction:column;" align="center">
-    <div style="width:100%;text-align:center;">Sectorisation Plan Display</div>
+    <div style="width:100%;text-align:center;">Draw and rotate 3D points on 2D canvas</div>
     <img style="margin-bottom: 10px;" src="assets/img/drawpoint3d.png" alt="Radar Window Application" style="width:50%;"/>
   </div>
   <div style="padding: 20px;display:flex;flex-direction:column;" align="center">

@@ -93,7 +93,7 @@
   </div>
   <div style="padding: 20px;display:flex;flex-direction:column;" align="center">
     <div style="width:100%;text-align:center;">Sectorisation Plan Display</div>
-    <img style="margin-bottom: 10px;" src="assets/img/drawpoint3d" alt="Radar Window Application" style="width:50%;"/>
+    <img style="margin-bottom: 10px;" src="assets/img/drawpoint3d.png" alt="Radar Window Application" style="width:50%;"/>
   </div>
   <div style="padding: 20px;display:flex;flex-direction:column;" align="center">
     <div style="width:100%;text-align:center;">Digital Navigation Tool: MAP</div>
